@@ -12,30 +12,29 @@ const About = () => {
         <div className="space-y-6 text-lg text-gray-300 lg:pt-16">
 
           <p className="transition-all duration-500 delay-100">
-            Hello! I'm <span className="font-semibold text-white">Sumit Kumar</span>, a{" "}
-            <span className="text-purple-400">Software Development and Technical Education Professional</span>{" "}
-            with a strong foundation in Full-Stack Development, the MERN Stack, and modern web technologies,
-            including React.js, JavaScript, TypeScript, Node.js, Express.js, MongoDB, and RESTful APIs.
+            Hello! I'm <span className="font-semibold text-white">Sumit Kumar</span>, a 
+            <span className="text-purple-400"> Full Stack / MERN Developer</span> with 1+ years of experience 
+            building scalable, production-ready web applications using React.js, Node.js, Express.js, and MongoDB. 
+            I hold an <span className="text-purple-400">M.Tech in AI & Data Science</span> from VIT Bhopal University 
+            and an MCA from ABES Engineering College.
           </p>
 
           <p className="transition-all duration-500 delay-200">
-            I am currently an{" "}
-            <span className="text-purple-400">Assistant Professor – Full-Stack Development at Coding Pro</span>,
-            teaching engineering students AI/ML, frontend, backend, and full-stack development through
-            lectures, practical labs, and hands-on coding. Previously, I worked as a Software Development
-            Instructor (MERN Stack) at NxtWave and a Full Stack Developer at NestBotics Pvt. Ltd.
+            I am currently working as a <span className="text-purple-400">Software Development Engineer (MERN) at NxtWave</span>, 
+            contributing to small full-stack projects, building frontend interfaces, developing backend APIs, integrating databases, 
+            and deploying production-ready applications.
           </p>
 
           <p className="transition-all duration-500 delay-300">
-            I hold an <span className="text-purple-400">M.Tech in Artificial Intelligence and Data Science</span>{" "}
-            from VIT Bhopal University, along with an MCA from ABES Engineering College and a BCA from CCS
-            University, focusing on bridging industry practices with academic learning through hands-on,
-            project-based implementation.
+            Previously, I worked as a <span className="font-semibold text-white">Full Stack Developer at NestBotics Pvt. Ltd.</span>, 
+            where I designed responsive UI using React.js, Tailwind CSS, and Material-UI, developed RESTful APIs with 
+            Node.js and Express, and managed MySQL and MongoDB databases. I collaborated in Agile teams to deliver 
+            end-to-end features with clean code and proper state management.
           </p>
 
           <p className="transition-all duration-500 delay-400">
-            I enjoy building scalable applications, solving complex problems, and mentoring developers in
-            clean coding practices, API design, and modern architectures.
+            I enjoy creating clean, scalable applications, solving complex problems, and continuously improving development workflows. 
+            I am always learning new technologies to expand my skills and deliver impactful digital solutions.
           </p>
 
           <p className="text-lg font-semibold text-white">
